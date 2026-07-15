@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b)",
+      "Bash(findstr /i \"Farmer\")",
+      "Bash(dir src *)",
+      "Bash(findstr /i /v \"node_modules\")",
+      "Bash(dir /b)",
+      "Bash(findstr /i \"gateway\")",
+      "PowerShell(Set-Location \"C:\\\\Users\\\\2506611\\\\Downloads\\\\AgriLink\\\\AgriLink\"; .\\\\mvnw.cmd -q -pl iam-service -am -DskipTests compile 2>$null | Select-String -Pattern \"BUILD|ERROR\" ; \"exit=$LASTEXITCODE\")",
+      "Bash(python -c ' *)",
+      "Bash(which pdftotext *)"
+    ]
+  }
+}
